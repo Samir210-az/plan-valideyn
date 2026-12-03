@@ -1,6 +1,6 @@
 # Valideyn Reabilitasiya Bələdçisi
 
-AN Psixoloji Dəstək və Reabilitasiya Mərkəzi üçün hazırlanmış, **yalnız valideynin uşaqla evdə işləməsi** üçün nəzərdə tutulmuş fərdi gündəlik bələdçi. Tək HTML fayl olaraq internetsiz işləyir.
+SECURITY GROUP üçün hazırlanmış, **yalnız valideynin uşaqla evdə işləməsi** üçün nəzərdə tutulmuş fərdi gündəlik bələdçi. Tək HTML fayl olaraq internetsiz işləyir.
 
 ## Fərqi nədir?
 `plan` repоsundan fərqli olaraq bu versiya mütəxəssis (Psixoloq/Loqoped/Erqoterapevt/Psixopedaqoq) bölmələri yaratmır — yalnız valideynin **Səhər / Gündüz / Axşam** üzrə konkret, addım-addım nə etməli olduğunu göstərir.
